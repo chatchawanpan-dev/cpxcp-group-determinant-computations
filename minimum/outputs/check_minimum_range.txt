@@ -1,0 +1,9 @@
+cutoff p < 10000000
+primes checked (p >= 11): 664575
+irregular primes checked: 261871
+irregular pairs checked: 332639
+profile checks: 1417273 odd profile checks: 376349
+agreement with local census: 17981 rows
+minimum odd-profile margin (margin, p, t, d, r, indices): (6, 257, 3, 246, 3, [164])
+profiles failing the criterion: 0 []
+sha256 of table rows for p below cutoff: 8b9a78655cc59a3f9693a8ae24622c8212563a06d6490b914943e535ec46eed1

@@ -1,5 +1,7 @@
 # Computational guide
 
+The [minimum-criterion computation](minimum/README.md) gives the original inputs, checker, output certificate, and reproduction command for equation (1.3) on `11 <= p < 10000000`.
+
 This guide describes the finite inputs and certificate formats of the computations
 for the manuscript. Run commands from the repository root.
 `inputs/run_cases.json` is the case manifest; its 13 case identifiers also name the

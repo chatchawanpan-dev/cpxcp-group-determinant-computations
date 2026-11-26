@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-15",
-  "package_version": "Revision 4 (public repository)",
+  "date": "2026-11-26",
+  "package_version": "Revision 5 (minimum criterion)",
   "scope": "Complete computational code, inputs, outputs, run records and verification reports for the manuscript. Absolute local paths in run records are replaced by placeholders.",
   "files": [
     {
       "path": "COMPUTATIONAL_GUIDE.md",
-      "bytes": 23538,
-      "sha256": "b05cbeb77875e76ba55ed77fbc1dc6a0be5f35c8bb3b044296510dc1c6722670"
+      "bytes": 23719,
+      "sha256": "47273c4a5e6a2a50c42d31ea527af06555a8c939f72e9627823f445b3ba72030"
     },
     {
       "path": "LICENSE",
@@ -15,8 +15,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4783,
-      "sha256": "623659225f98f8d7b90f8bf18ce90d15fe65c00d2bd28a4ca9e086452a170060"
+      "bytes": 5211,
+      "sha256": "725c87323968f75ecbf032c0dee322a589bcef4a37a5ad4c01e2e8121f3e7ec6"
     },
     {
       "path": "density_and_census/README.md",
@@ -177,6 +177,36 @@
       "path": "magma/prime_cofactor_counts.m",
       "bytes": 2646,
       "sha256": "426845614aae7807d6265f13c6a17f076f34732ac401255856452b4c365cdaa7"
+    },
+    {
+      "path": "minimum/README.md",
+      "bytes": 3070,
+      "sha256": "a8e609ec7a3b04abbac8e05c60a0d5b4bd6264e927a6b7ad76689f7bf4bb0d92"
+    },
+    {
+      "path": "minimum/certificate.json",
+      "bytes": 2401,
+      "sha256": "f328a0bcab7d1b0abee4635a4939a74acd6c68ed52bd3b987ceca1a9807ab901"
+    },
+    {
+      "path": "minimum/check_minimum_range.py",
+      "bytes": 3280,
+      "sha256": "3e3455e8fadb71eefcff7f99f6ee222550a884ed8b5f58376584aaff9bd68cea"
+    },
+    {
+      "path": "minimum/inputs/hho_indices_p_lt_10000000_with_sentinel.txt.gz",
+      "bytes": 3113578,
+      "sha256": "1d90cb5c811e69567004afa6d98f1d02c30aee71454cb457c3bec76bcb1e7f8b"
+    },
+    {
+      "path": "minimum/outputs/check_minimum_range.txt",
+      "bytes": 437,
+      "sha256": "abaefa6188d3f61e045ab2d0f3f36c0635ad30ef3fb97f966242c7846cdd2034"
+    },
+    {
+      "path": "minimum/reproduce.py",
+      "bytes": 2917,
+      "sha256": "c04fae8009187e567c614cbacd68553e4b36666509af0e56fc3cfa7136846abb"
     },
     {
       "path": "outputs/magma/defect_distribution_p13_B1.2e7.txt",

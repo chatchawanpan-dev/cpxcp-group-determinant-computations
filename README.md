@@ -18,6 +18,7 @@ use of Vandiver's conjecture is as stated in the manuscript.
 | Table 2 (`r_p` for the 17981 primes `7 <= p < 200000`, observed and predicted by the independence model) | [`density_and_census/`](density_and_census/README.md) |
 | Section 8, finite checks of the construction in the proof of Theorem D | [`density_and_census/`](density_and_census/README.md) (`mechanism_test.py`, `theorem_d_construction.py`) |
 | Table 3 (primes `ℓ` with `p^{p+4} ℓ` a determinant, `p = 11, 13`) and the counts 202714 and 31 | `magma_p11_B30000000`, `magma_p13_B12000000`, `magma_p13_B40000000` |
+| Corollary 1.3, criterion (1.3) for all 664,575 primes `11 <= p < 10000000` | [Checker, original input, certificate and output](minimum/README.md) |
 | Equation (9.1), the generator of norm 77419 and its coordinates | `python_generator_certificate` |
 | Section 9, the vector `v` with `Θ(v) = 11^15 · 77419` | `magma_vector_p11_77419` |
 
@@ -32,6 +33,9 @@ data formats. `review_controls/` holds five additional finite checks, and
 version of the computations.
 
 ## Quick checks (Python only, a few minutes)
+
+For criterion (1.3), run `python3 minimum/reproduce.py` from the repository root.
+This check uses the deposited inputs and the Python standard library.
 
 Python 3.13 with the pinned packages:
 
@@ -85,4 +89,4 @@ older programs refer to section numbers of an earlier version of the manuscript.
 
 ## License
 
-MIT; see [LICENSE](LICENSE).
+Software is available under the [MIT license](LICENSE). The [numerical input for criterion (1.3)](minimum/README.md) is credited to Hart, Harvey and Ong.
